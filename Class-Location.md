@@ -36,10 +36,10 @@ Function returns the location's description.
 
 ### Function getSubLocations
 ```java
-public ArrayList<SubLocation> getSubLocations()
+public ArrayList< Sublocation > getSubLocations()
 ```
 
-Function returns the list of sublocations (see [[SubLocation|Class-SubLocation]] class).
+Function returns the list of sublocations (see [[Sublocation|Class-Sublocation]] class).
 
 ### Function getCategories
 ```java
@@ -50,7 +50,7 @@ Function returns the list of venue categories defined for the location (see [[Ca
 
 ### Function getSublocationById
 ```java
-public SubLocation getSublocationById(int id)
+public Sublocation getSublocationById(int id)
 ```
 Function is used for obtaining a sublocation with the specified identifier from the current location.
 
@@ -58,7 +58,7 @@ Function is used for obtaining a sublocation with the specified identifier from 
  * `id` — the category identifier.
 
 ##### Return value
-The [[SubLocation|Class-SubLocation]] of the current location with the specified
+The [[Sublocation|Class-Sublocation]] of the current location with the specified
 identifier, if it exists. If sublocation with the specified identifier doesn't
 exist, function returns `null`.
 
