@@ -69,7 +69,7 @@ name, uuid, guid, alias, point, etc.
 
   * **[[Class Eddystone|Class-Eddystone]]** contains eddystone parameters: name, namespace id, instance id, power, point, etc.
 
-  * **[[Class Wifi|Class-Wifi]]** contains beacon parameters: name, uuid, point, etc.
+  * **[[Class Wifi|Class-Wifi]]** contains wifi parameters: name, uuid, point, etc.
 
 ## Location View classes
 
