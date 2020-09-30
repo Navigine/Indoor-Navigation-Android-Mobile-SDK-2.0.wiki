@@ -81,6 +81,24 @@ name, uuid, guid, alias, point, etc.
 
 **[[Class TextureMapObject|Class-TextureMapObject]]** is used for displaying the image objects on map with different styles.
 
+## Listeners
+
+**[[Class LocationListListener|Class-LocationListListener]]** is used for notifying user about new [[LocationInfo|Class-LocationInfo]] list loaded from server.
+
+**[[Class LocationListener|Class-LocationListener]]** is used for notifying user after successfully setting the [[Location|Class-Location]].
+
+**[[Class PositionListener|Class-PositionListener]]** is used for notifying user after the [[Position|Class-Position]] will be changed.
+
+**[[Class RouteListener|Class-RouteListener]]** is used for notifying user after the new [[RoutePaths|Class-RoutePath]] will be calculated for the current target point.
+
+**[[Class ZoneListener|Class-ZoneListener]]** is used for notifying user after the [[Zone|Class-Zone]] will be entered or leaved.
+
+**[[Class NotificationListener|Class-NotificationListener]]** is used for notifying user after the [[Notification|Class-Notification]] will be handled from some beacon.
+
+**[[Class InspectListener|Class-InspectListener]]** is used for notifying user after the [[Location|Class-Location]] will be changed or its changes will be uploaded.
+
+**[[Class MeasurementListener|Class-MeasurementListener]]** is used for notifying user after the new scanned sensors and signals will be arrived.
+
 ## Secondary classes
 
 **[[Class Notification|Class-Notification]]** contains notification parameters: identifier, 
