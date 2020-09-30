@@ -36,7 +36,7 @@ Function returns the location's description.
 
 ### Function getSubLocations
 ```java
-public ArrayList< Sublocation > getSubLocations()
+public ArrayList<Sublocation> getSubLocations()
 ```
 
 Function returns the list of sublocations (see [[Sublocation|Class-Sublocation]] class).
