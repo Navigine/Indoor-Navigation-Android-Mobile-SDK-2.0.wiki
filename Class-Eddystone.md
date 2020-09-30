@@ -32,6 +32,13 @@ public String getInstanceId()
 
 Function returns the eddystone's instance id.
 
+### Function getName
+```java
+public String getName()
+```
+
+Function returns the eddystone's name.
+
 ### Function getPoint
 ```java
 public Point getPoint()
