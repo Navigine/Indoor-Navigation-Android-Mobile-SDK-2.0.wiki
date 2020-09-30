@@ -1,0 +1,78 @@
+Location class is used for storing location parameters: identifier, version,
+name, a list of sublocations, etc. Location instance can be obtained from [[LocationManager|class-LocationManager]]
+using [[LocationListeners'|class-LocationListener]] callback, when the location is loaded.
+
+Referenced from: [[LocationManager|Class-LocationManager]].
+
+## Public methods
+
+### Function getId
+```java
+public int getId()
+```
+
+Function returns the location's identifier.
+
+### Function getVersion
+```java
+public int getVersion()
+```
+
+Function returns the location's version.
+
+### Function getName
+```java
+public String getName()
+```
+
+Function returns the location's name.
+
+### Function getDescript
+```java
+public String getDescript()
+```
+
+Function returns the location's description.
+
+### Function getSubLocations
+```java
+public ArrayList<SubLocation> getSubLocations()
+```
+
+Function returns the list of sublocations (see [[SubLocation|Class-SubLocation]] class).
+
+### Function getCategories
+```java
+public ArrayList<Category> getCategories()
+```
+
+Function returns the list of venue categories defined for the location (see [[Category|Class-Category]] class).
+
+### Function getSublocationById
+```java
+public SubLocation getSublocationById(int id)
+```
+Function is used for obtaining a sublocation with the specified identifier from the current location.
+
+##### Parameters
+ * `id` — the category identifier.
+
+##### Return value
+The [[SubLocation|Class-SubLocation]] of the current location with the specified
+identifier, if it exists. If sublocation with the specified identifier doesn't
+exist, function returns `null`.
+
+### Function getCategoryById
+```java
+public Category getCategoryById(int id)
+```
+Function is used for obtaining a category with the specified identifier from the current location.
+
+##### Parameters
+ * `id` — the category identifier.
+
+##### Return value
+The [[Category |Class-Category]] of the current location with the specified
+identifier, if it exists. If category with the specified identifier doesn't
+exist, function returns `null`.
+
