@@ -50,7 +50,7 @@ Function returns the sublocation's azimuth angle (in degrees, clockwise).
 
 ### Function getImageId
 ```java
-public string getImageId()
+public String getImageId()
 ```
 
 Function returns the image id, which will be used for getting [[Image|Class-Image]] using [[ResourceManager|Class-ResourceManager]].
