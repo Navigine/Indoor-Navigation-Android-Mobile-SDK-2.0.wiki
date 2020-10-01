@@ -76,14 +76,6 @@ public ArrayList<Wifi> getWifis()
 
 Function returns the list of wifis, attached to this sublocation (see [[Wifi|Class-Wifi]] class).
 
-### Function getReferencePoints
-```java
-public ArrayList<ReferencePoint> getReferencePoints()
-```
-
-Function returns the list of reference points, attached to this sublocation (see [[ReferencePoint|Class-ReferencePoint]] class).
-
-
 ### Function getVenues
 ```java
 public ArrayList<Venue> getVenues()
