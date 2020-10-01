@@ -1,6 +1,6 @@
 Sublocation class is used for storing sublocation parameters: identifier, name,
 width, heigth, etc. The list of sublocations for the current location
-can be obtained from Location class using public method [[Location.getSubLocations|Class-Location#function-getsublocations]].
+can be obtained from Location class using public method [[Location.getSublocations|Class-Location#function-getsublocations]].
 
 Referenced from: [[Location|Class-Location]].
 
