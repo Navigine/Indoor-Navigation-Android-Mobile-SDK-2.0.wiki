@@ -145,6 +145,8 @@ ResourceManager instance, which could be used for working with images, uploading
 
 ## Usage example
 
+Do not forget to set your User Hash and server before getting the instance of NavigineSdk, so it would be correctly initialised!
+
 ```java
 ...
 
