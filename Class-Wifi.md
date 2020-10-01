@@ -11,9 +11,9 @@ public int getLocationId()
 
 Function returns the wifi's location identifier.
 
-### Function getSubLocationId
+### Function getSublocationId
 ```java
-public int getSubLocationId()
+public int getSublocationId()
 ```
 
 Function returns the wifi's sublocation identifier.
