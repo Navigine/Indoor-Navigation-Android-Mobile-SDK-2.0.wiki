@@ -49,7 +49,7 @@ for adding [[LocationListener|Class-LocationListener]] callback and for setting 
 **[[Class Location|Class-Location]]** contains location parameters: identifier,
 name, version, a list of sublocations, etc.
 
-**[[Class SubLocation|Class-SubLocation]]** contains sublocation parameters:
+**[[Class Sublocation|Class-Sublocation]]** contains sublocation parameters:
 identifier, name, width, height, list of transmitters of all types, etc.
 
 **[[Class Category|Class-Category]]** contains category parameters: identifier,
