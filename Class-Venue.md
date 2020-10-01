@@ -1,6 +1,6 @@
 Venue class is used for storing location venues.
 
-Referenced from: [[SubLocation|Class-SubLocation]].
+Referenced from: [[Sublocation|Class-Sublocation]].
 
 ## Public methods
 
