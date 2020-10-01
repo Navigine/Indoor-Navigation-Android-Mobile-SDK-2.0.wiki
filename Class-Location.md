@@ -34,9 +34,9 @@ public String getDescript()
 
 Function returns the location's description.
 
-### Function getSubLocations
+### Function getSublocations
 ```java
-public ArrayList<Sublocation> getSubLocations()
+public ArrayList<Sublocation> getSublocations()
 ```
 
 Function returns the list of sublocations (see [[Sublocation|Class-Sublocation]] class).
