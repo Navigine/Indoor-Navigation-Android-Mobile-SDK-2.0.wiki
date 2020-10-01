@@ -55,8 +55,6 @@ identifier, name, width, height, list of transmitters of all types, etc.
 **[[Class Category|Class-Category]]** contains category parameters: identifier,
 name and image id.
 
-**[[Class ReferencePoint|Class-ReferencePoint]]** contains reference point parameters: name, uuid, quality, entries, point, etc.
-
 **[[Class Venue|Class-Venue]]** contains venue parameters: identifier, 
 name, major, phone, description, point, etc.
 
