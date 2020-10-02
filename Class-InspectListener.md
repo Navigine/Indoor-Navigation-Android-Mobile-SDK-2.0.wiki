@@ -1,4 +1,4 @@
-Class InspectListener provides a callback to be invoked when the location will be changed or uploaded[[InspectManager class|Class-InspectManager]]. The callback is invoked in the UI thread.
+Class InspectListener provides a callback to be invoked when the location will be changed or uploaded using [[InspectManager class|Class-InspectManager]]. The callback is invoked in the UI thread.
 
 Referenced from: [[InspectManager|Class-InspectManager]].
 
