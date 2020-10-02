@@ -1,13 +1,13 @@
 Class ResourceListener provides a callback to be invoked when
-[[ResourceManager|Class-ResourceManager]] updates the sensors and signals data. The callback is
+[[ResourceManager|Class-ResourceManager]] will load or fail loading of the image. The callback is
 invoked in the UI thread.
 
-Referenced from: [[ResourceManager|Class-ResourceManager]], [[SensorMeasurement|Class-SensorMeasurement]], [[SignalMeasurement|Class-SignalMeasurement]].
+Referenced from: [[ResourceManager|Class-ResourceManager]], ].
 
 ```java
 public class ResourceListener
 {
-  public abstract void onSensorMeasurementDetected(HashMap<SensorType, SensorMeasurement> sensors);
-  public abstract void onSignalMeasurementDetected(HashMap<String, SignalMeasurement> signals);
+  public abstract void onLoaded(String imageId, Image image);
+  public abstract void onFailed(String imageId, Error error);
 }
 ```
