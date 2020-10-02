@@ -5,7 +5,7 @@ Referenced from: [[NavigineSdk|Class-NavigineSdk]].
 ```java
 public class LocationListListener
 {
-  public abstract void onLocationListLoaded(HashMap<Integer, LocationInfo> idToLocationInfoMap);
-  public abstract void onLocationListFailed(Error error);
+  public void onLocationListLoaded(HashMap<Integer, LocationInfo> idToLocationInfoMap);
+  public void onLocationListFailed(Error error);
 }
 ```
