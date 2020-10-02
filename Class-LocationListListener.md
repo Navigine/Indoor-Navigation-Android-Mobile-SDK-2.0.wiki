@@ -1,4 +1,4 @@
-Class `LocationListListener ` provides a callback to be invoked when the list of locations will be downloaded from the server. The callback is invoked in the UI thread.
+Class LocationListListener provides a callback to be invoked when the list of locations will be downloaded from the server. The callback is invoked in the UI thread.
 
 Referenced from: [[NavigineSdk|Class-NavigineSdk]].
 
