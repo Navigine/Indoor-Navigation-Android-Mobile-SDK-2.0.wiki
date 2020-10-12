@@ -9,7 +9,7 @@ Referenced from: [[NavigineSdk|Class-NavigineSdk]].
 public void addPositionListener(PositionListener positionListener)
 ```
 
-Function is used for adding [[PositionListener|Class-PositionListener]] class element and getting callbacks about new user position.
+Function is used for adding [[PositionListener|Class-PositionListener]] class element which will notify about new user position.
 
 ##### Parameters
  * `PositionListener ` — [[PositionListener|Class-PositionListener]] class element.
