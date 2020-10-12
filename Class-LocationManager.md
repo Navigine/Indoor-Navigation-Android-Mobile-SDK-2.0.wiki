@@ -12,7 +12,7 @@ public void addLocationListener(LocationListener locationListener)
 Function is used for adding [[LocationListener|Class-LocationListener]] class element which will notify about newly downloaded and set location.
 
 ##### Parameters
- * `LocationListener ` — [[LocationListener|Class-LocationListener]] class element.
+ * `locationListener ` — [[LocationListener|Class-LocationListener]] class element.
 
 ### Function removeLocationListener
 ```java
