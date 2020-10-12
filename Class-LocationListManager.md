@@ -9,7 +9,7 @@ Referenced from: [[NavigineSdk|Class-NavigineSdk]].
 public void addLocationListListener(LocationListListener locationListListener)
 ```
 
-Function is used for adding [[LocationListListener|Class-LocationListListener]] class element and getting callbacks about newly downloaded location info list.
+Function is used for adding [[LocationListListener|Class-LocationListListener]] class element which will notify about newly downloaded location info list.
 
 ##### Parameters
  * `locationListListener ` — [[LocationListListener|Class-LocationListListener]] class element.
