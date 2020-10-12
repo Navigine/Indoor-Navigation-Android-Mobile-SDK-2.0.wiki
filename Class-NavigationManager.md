@@ -12,7 +12,7 @@ public void addPositionListener(PositionListener positionListener)
 Function is used for adding [[PositionListener|Class-PositionListener]] class element which will notify about new user position.
 
 ##### Parameters
- * `PositionListener ` — [[PositionListener|Class-PositionListener]] class element.
+ * `positionListener ` — [[PositionListener|Class-PositionListener]] class element.
 
 ### Function startLogRecording
 ```java
