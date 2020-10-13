@@ -98,6 +98,8 @@ name, uuid, guid, alias, point, etc.
 
 **[[Class ResourceListener|Class-ResourceListener]]** is used for notifying when the image is loaded or failed.
 
+**[[Class ResourceUploadListener|Class-ResourceUploadListener]]** is used for notifying when the file is loaded to the server or failed. 
+
 ## Secondary classes
 
 **[[Class Notification|Class-Notification]]** contains notification parameters: identifier, 
