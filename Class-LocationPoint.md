@@ -17,6 +17,8 @@ Function returns the beacon's location identifier.
 public int getSublocationId()
 ```
 
+Function returns the beacon's sublocation identifier.
+
 ### Function getPoint
 ```java
 public Point getPoint()
