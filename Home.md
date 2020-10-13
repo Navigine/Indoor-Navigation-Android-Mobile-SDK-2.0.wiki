@@ -147,5 +147,5 @@ For Navigation library to work in your application, you should add the following
 
 # Useful links
 
-**[[Getting Started]]** page provides a short guide for starting using Navigation library
+**[[Getting Started|Getting-Started]]** page provides a short guide for starting using Navigation library
 in your own applications.
