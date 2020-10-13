@@ -145,7 +145,7 @@ For Navigation library to work in your application, you should add the following
   <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
 ```
 
-# Useful links
+# Useful links and tutorials
 
 **[[Getting Started|Getting-Started]]** page provides a short guide for starting using Navigation library
 in your own applications.
