@@ -9,14 +9,14 @@ Referenced from: [[PositionListener|Class-PositionListener]].
 public int getLocationId()
 ```
 
-Function returns the beacon's location identifier.
+Function returns the position's location identifier.
 
 ### Function getSublocationId
 ```java
 public int getSublocationId()
 ```
 
-Function returns the beacon's sublocation identifier.
+Function returns the position's sublocation identifier.
 
 ### Function getPoint
 ```java
@@ -30,11 +30,11 @@ Function returns the X and Y coordinates in meters as Point (within the sublocat
 public float getAccuracy()
 ```
 
-Function returns the positions' accuracy.
+Function returns the position's accuracy.
 
 ### Function getAzimuth
 ```java
 public float getAzimuth()
 ```
 
-Function returns the positions' accuracy.
+Function returns the position's accuracy.
