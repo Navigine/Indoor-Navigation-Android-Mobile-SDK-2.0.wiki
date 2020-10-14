@@ -108,6 +108,8 @@ title, content and image id.
 **[[Class Position|Class-Position]]** contains position parameters: identifier, 
 point, time, list of [[RoutePaths|Class-RoutePath]], etc.
 
+**[[Class Image|Class-Image]]** contains image parameters and could be used for getting Bitmap: data, width, height.
+
 **[[Class RoutePath|Class-RoutePath]]** contains route path parameters: length, 
 list of [[RouteEvents|Class-RouteEvent]], list of [[LocationPoints|Class-LocationPoint]].
 
