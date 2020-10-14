@@ -92,7 +92,7 @@ name, uuid, guid, alias, point, etc.
 
 **[[Class NotificationListener|Class-NotificationListener]]** is used for notifying user after the [[Notification|Class-Notification]] will be handled from some beacon.
 
-**[[Class InspectListener|Class-InspectListener]]** is used for notifying user after the [[Location|Class-Location]] will be changed or its changes will be uploaded.
+**[[Class LocationEditListener|Class-LocationEditListener]]** is used for notifying user after the [[Location|Class-Location]] will be changed or its changes will be uploaded.
 
 **[[Class MeasurementListener|Class-MeasurementListener]]** is used for notifying user after the new scanned sensors and signals will be arrived.
 
