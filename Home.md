@@ -39,7 +39,7 @@ for adding [[LocationListener|Class-LocationListener]] callback and for setting 
 
 **[[Class MeasurementManager|Class-MeasurementManager]]** is used for working with the sensors and signals. It contains public functions for adding [[MeasurementListener|Class-MeasurementListener]] which will provide  the current signals and sensors data.
 
-**[[Class InspectManager|Class-InspectManager]]** is used for editing [[Location|Class-Location]] elements and uploading changes to the server. It provides public functions for editing most of the transmitters, uploading changes, and adding [[InspectListener|Class-InspectListener]] callback which will notify about location changes and uploading statuses.
+**[[Class LocationEditManager|Class-LocationEditManager]]** is used for editing [[Location|Class-Location]] elements and uploading changes to the server. It provides public functions for editing most of the transmitters, uploading changes, and adding [[LocationEditListener|Class-LocationEditListener]] callback which will notify about location changes and uploading statuses.
 
 **[[Class ResourceManager|Class-ResourceManager]]** provides public functions for working with the images, user events and files, working with recorded logs.
 
