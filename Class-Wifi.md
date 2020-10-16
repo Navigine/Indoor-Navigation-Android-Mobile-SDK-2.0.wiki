@@ -1,4 +1,4 @@
-Eddystone class is used for storing wifis ([[Wi-Fi|https://en.wikipedia.org/wiki/Wi-Fi]]).
+Wifi class is used for storing wifis ([[Wi-Fi|https://en.wikipedia.org/wiki/Wi-Fi]]).
 
 Referenced from: [[Sublocation|Class-Sublocation]].
 
