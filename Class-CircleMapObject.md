@@ -12,7 +12,7 @@ public void setPosition(Point point)
 Function sets the position of circle object on the map.
 
 ##### Parameters
- * `point` — [[Point|Class-Point]] class element in metric coordinates.
+ * `point` — x and y metric coordinates.
 
 ### Function getPosition
 ```java
@@ -22,7 +22,7 @@ public Point getPosition()
 Function returns the position of circle object on the map.
 
 ##### Return value
-[[Point|Class-Point]] class element in metric coordinates.
+X and y metric coordinates of circle object.
 
 ### Function setRadius
 ```java
