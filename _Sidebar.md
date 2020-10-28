@@ -1,8 +1,5 @@
 **Tutorials**
- * [[Navigine App Tutorial|Navigine-App-Tutorial]]
- * [[Android Studio Integration|Android-Studio-Integration]]
  * [[Getting Started|Getting-Started]]
- * [[Push Notifications|Push-notifications]]
 
 **Classes**
  * **[[NavigineSdk|Class-NavigineSdk]]**
