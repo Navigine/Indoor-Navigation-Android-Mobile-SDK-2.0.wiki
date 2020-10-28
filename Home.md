@@ -72,35 +72,47 @@ name, uuid, guid, alias, point, etc.
 
 **[[Class LocationView|Class-LocationView]]** is used for displaying the location and elements on it, for making routes, adding map elements and working with gestures.
 
-**[[Class TouchInput|Class-TouchInput]]** is used for interacting with gestures and touches.
-
 **[[Class CircleMapObject|Class-CircleMapObject]]** is used for displaying the circle objects on map with different styles.
 
 **[[Class LineMapObject|Class-LineMapObject]]** is used for displaying the poly-line objects on map with different styles.
 
 **[[Class TextureMapObject|Class-TextureMapObject]]** is used for displaying the image objects on map with different styles.
 
+**[[Class TouchInput|Class-TouchInput]]** is used for interacting with gestures and touches.
+
+## Gesture and touch interfaces
+
+**[[PanResponder|Class-PanResponder]]** interface is used for notifying about scrolling on screen and fling.
+
+**[[ScaleResponder|Class-ScaleResponder]]** interface is used for notifying about zooming in and out.
+
+**[[LongPressResponder|Class-LongPressResponder]]** interface is used for notifying about long press.
+
+**[[DoubleTapResponder|Class-DoubleTapResponder]]** interface is used for notifying about double press.
+
+**[[TapResponder|Class-TapResponder]]** interface is used for notifying about tap on the screen.
+
 ## Listeners
 
-**[[Class LocationListListener|Class-LocationListListener]]** is used for notifying user about new [[LocationInfo|Class-LocationInfo]] list loaded from server.
+**[[LocationListListener|Class-LocationListListener]]** is used for notifying user about new [[LocationInfo|Class-LocationInfo]] list loaded from server.
 
-**[[Class LocationListener|Class-LocationListener]]** is used for notifying user after successfully setting the [[Location|Class-Location]].
+**[[LocationListener|Class-LocationListener]]** is used for notifying user after successfully setting the [[Location|Class-Location]].
 
-**[[Class PositionListener|Class-PositionListener]]** is used for notifying user after the [[Position|Class-Position]] will be changed.
+**[[PositionListener|Class-PositionListener]]** is used for notifying user after the [[Position|Class-Position]] will be changed.
 
-**[[Class RouteListener|Class-RouteListener]]** is used for notifying user after the new [[RoutePaths|Class-RoutePath]] will be calculated for the current target point.
+**[[RouteListener|Class-RouteListener]]** is used for notifying user after the new [[RoutePaths|Class-RoutePath]] will be calculated for the current target point.
 
-**[[Class ZoneListener|Class-ZoneListener]]** is used for notifying user after the [[Zone|Class-Zone]] will be entered or leaved.
+**[[ZoneListener|Class-ZoneListener]]** is used for notifying user after the [[Zone|Class-Zone]] will be entered or leaved.
 
-**[[Class NotificationListener|Class-NotificationListener]]** is used for notifying user after the [[Notification|Class-Notification]] will be handled from some beacon.
+**[[NotificationListener|Class-NotificationListener]]** is used for notifying user after the [[Notification|Class-Notification]] will be handled from some beacon.
 
-**[[Class LocationEditListener|Class-LocationEditListener]]** is used for notifying user after the [[Location|Class-Location]] will be changed or its changes will be uploaded.
+**[[LocationEditListener|Class-LocationEditListener]]** is used for notifying user after the [[Location|Class-Location]] will be changed or its changes will be uploaded.
 
-**[[Class MeasurementListener|Class-MeasurementListener]]** is used for notifying user after the new scanned sensors and signals will be arrived.
+**[[MeasurementListener|Class-MeasurementListener]]** is used for notifying user after the new scanned sensors and signals will be arrived.
 
-**[[Class ResourceListener|Class-ResourceListener]]** is used for notifying when the image is loaded or failed.
+**[[ResourceListener|Class-ResourceListener]]** is used for notifying when the image is loaded or failed.
 
-**[[Class ResourceUploadListener|Class-ResourceUploadListener]]** is used for notifying when the file is loaded to the server or failed. 
+**[[ResourceUploadListener|Class-ResourceUploadListener]]** is used for notifying when the file is loaded to the server or failed. 
 
 ## Secondary classes
 
