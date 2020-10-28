@@ -22,7 +22,7 @@ public int getWidth()
 Function returns the width of image.
 
 ##### Return value
-Width of image.
+Width of the image in pixels.
 
 ### Function getHeight
 ```java
@@ -32,4 +32,4 @@ public int getHeight()
 Function returns the height of image.
 
 ##### Return value
-Height of image.
+Height of the image in pixels.
