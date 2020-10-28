@@ -21,6 +21,7 @@
  * [[Eddystone|Class-Eddystone]]
  * [[Wifi|Class-Wifi]]
  * [[LocationView|Class-LocationView]]
+ * [[TouchInput|Class-TouchInput]]
  * [[CircleMapObject|Class-CircleMapObject]]
  * [[LineMapObject|Class-LineMapObject]]
  * [[TextureMapObject|Class-TextureMapObject]]
