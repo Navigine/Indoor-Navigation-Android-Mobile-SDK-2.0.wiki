@@ -27,4 +27,8 @@ Function decodes a rectangle region in the image specified by rect.
 
 ##### Parameters
  * `rectangle` — byte array of image data.
- * `sampleSize` — if set to a value > 1, requests the decoder to subsample the original image, returning a smaller image to save memory..
+ * `sampleSize` — if set to a value > 1, requests the decoder to subsample the original image, returning a smaller image to save memory.
+
+
+##### Return value
+Bitmap class instance.
