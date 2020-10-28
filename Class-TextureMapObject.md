@@ -80,7 +80,10 @@ Byte array of data.
 public void setEnabled(boolean visibility)
 ```
 
-Function is used for setting the visibility of circle object on the map.
+Function is used for setting the visibility of texture object on the map.
+
+##### Parameters
+ * `visibility` — visibility of texture map object on screen.
 
 ### Function setTexture
 ```java
