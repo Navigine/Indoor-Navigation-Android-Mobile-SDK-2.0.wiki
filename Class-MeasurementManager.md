@@ -9,17 +9,17 @@ Referenced from: [[NavigineSdk|Class-NavigineSdk]].
 public void addMeasurementListener(MeasurementListener measurementListener)
 ```
 
-Function is used for adding [[MeasurementManager|Class-MeasurementManager]] class element which will notify about scanned signals and sensors.
+Function is used for adding [[MeasurementListener|Class-MeasurementListener]] class element which will notify about scanned signals and sensors.
 
 ##### Parameters
- * `measurementListener` — [[MeasurementManager|Class-MeasurementManager]] class element.
+ * `measurementListener` — [[MeasurementListener|Class-MeasurementListener]] class element.
 
 ### Function removeMeasurementListener
 ```java
 public void removeMeasurementListener(MeasurementListener measurementListener)
 ```
 
-Function is used for removing previously added [[MeasurementManager|Class-MeasurementManager]] class element.
+Function is used for removing previously added [[MeasurementListener|Class-MeasurementListener]] class element.
 
 ##### Parameters
- * `measurementListener` — [[MeasurementManager|Class-MeasurementManager]] class element.
+ * `measurementListener` — [[MeasurementListener|Class-MeasurementListener]] class element.
