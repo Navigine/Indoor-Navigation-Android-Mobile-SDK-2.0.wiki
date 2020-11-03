@@ -1,6 +1,6 @@
 Interface TapResponder provides a callback to be invoked when the tap has been confirmed or cancelled.
 
-Referenced from: [[TouchInput|Class-RouteManager]].
+Referenced from: [[TouchInput|Class-TouchInput]].
 
 ```java
 public interface TapResponder {
