@@ -82,15 +82,15 @@ name, uuid, guid, alias, point, etc.
 
 ## Gesture and touch interfaces
 
-**[[PanResponder|Class-PanResponder]]** interface is used for notifying about scrolling on screen and fling.
+**[[PanResponder|Interface-PanResponder]]** interface is used for notifying about scrolling on screen and fling.
 
-**[[ScaleResponder|Class-ScaleResponder]]** interface is used for notifying about zooming in and out.
+**[[ScaleResponder|Interface-ScaleResponder]]** interface is used for notifying about zooming in and out.
 
-**[[LongPressResponder|Class-LongPressResponder]]** interface is used for notifying about long press.
+**[[LongPressResponder|Interface-LongPressResponder]]** interface is used for notifying about long press.
 
-**[[DoubleTapResponder|Class-DoubleTapResponder]]** interface is used for notifying about double press.
+**[[DoubleTapResponder|Interface-DoubleTapResponder]]** interface is used for notifying about double press.
 
-**[[TapResponder|Class-TapResponder]]** interface is used for notifying about tap on the screen.
+**[[TapResponder|Interface-TapResponder]]** interface is used for notifying about tap on the screen.
 
 ## Listeners
 
