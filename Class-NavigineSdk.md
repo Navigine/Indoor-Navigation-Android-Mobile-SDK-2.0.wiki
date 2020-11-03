@@ -117,12 +117,12 @@ This function returns the [[MeasurementManager|Class-MeasurementManager]] class 
 ##### Return value
 MeasurementManager instance, which could be used for working with signals and sensors. (See [[SignalMeasurement|Class-SignalMeasurement]] and [[SensorMeasurement|Class-SensorMeasurement]] classes).
 
-### Function getInspectManager
+### Function getLocationEditManager
 ```java
-public static InspectManager getInspectManager(LocationManager locationManager)
+public static LocationEditManager getLocationEditManager(LocationManager locationManager)
 ```
 
-This function returns the [[InspectManager|Class-InspectManager]] class instance.
+This function returns the [[LocationEditManager|Class-LocationEditManager]] class instance.
 
 ##### Parameters
  * `locationManager ` — [[LocationManager|Class-LocationManager]] class instance.
