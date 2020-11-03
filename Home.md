@@ -122,6 +122,11 @@ title, content and image id.
 **[[Class Position|Class-Position]]** contains position parameters: identifier, 
 point, time, list of [[RoutePaths|Class-RoutePath]], etc.
 
+**[[Class SignalMeasurement|Class-SignalMeasurement]]** contains signal parameters: identifier, 
+type, rssi and distance.
+
+**[[Class SensorMeasurement|Class-SensorMeasurement]]** contains sensor parameters: type and its values.
+
 **[[Class Image|Class-Image]]** contains image parameters and could be used for getting Bitmap: data, width, height.
 
 **[[Class RoutePath|Class-RoutePath]]** contains route path parameters: length, 
