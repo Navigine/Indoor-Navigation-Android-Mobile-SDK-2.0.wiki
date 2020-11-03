@@ -42,6 +42,8 @@
  * [[ResourceUploadListener|Class-ResourceUploadListener]]
  * [[Notification|Class-Notification]]
  * [[Position|Class-Position]]
+ * [[SignalMeasurement|Class-SignalMeasurement]]
+ * [[SensorMeasurement|Class-SensorMeasurement]]
  * [[Image|Class-Image]]
  * [[RoutePath|Class-RoutePath]]
  * [[RouteEvent|Class-RouteEvent]]
