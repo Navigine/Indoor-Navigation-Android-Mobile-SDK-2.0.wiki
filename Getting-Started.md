@@ -51,7 +51,7 @@ mLocationManager.setLocation(/* your location id */);
 ```
 
 ##### Step 6
-If location archive was successfully loaded you can start navigation (see [[NavigationManager|Class-NavigationManager]] for details). You can set the [[LocationView|Class-LocationView]] and it will display your position, or you can use [[NavigationManager|Class-NavigationManager]] and get updates about your position through [[PositionListener|Class-PositionListener]]
+If location archive was successfully loaded you can start navigation (see [[NavigationManager|Class-NavigationManager]] for details). You can set the [[LocationView|Class-LocationView]] and it will display your position, or you can use [[NavigationManager|Class-NavigationManager]] and get updates about your position through [[PositionListener|Class-PositionListener]].
 ```java
 NavigationManager mNavigationManager = mNavigineSdk.getNavigationManager();
 mNavigationManager.addPositionListener(new PositionListener() {
