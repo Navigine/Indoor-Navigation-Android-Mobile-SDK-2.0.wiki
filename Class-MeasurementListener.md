@@ -1,4 +1,4 @@
-Class MeasurementListener provides a callback to be invoked when
+MeasurementListener provides a callback to be invoked when
 [[MeasurementManager |Class-MeasurementManager]] updates the sensors and signals data. The callback is
 invoked in the UI thread.
 
