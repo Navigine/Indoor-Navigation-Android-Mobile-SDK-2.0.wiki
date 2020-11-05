@@ -1,4 +1,4 @@
-Class LocationEditListener provides a callback to be invoked when the location will be changed or uploaded using [[LocationEditManager class|Class-LocationEditManager]]. The callback is invoked in the UI thread.
+LocationEditListener provides a callback to be invoked when the location will be changed or uploaded using [[LocationEditManager class|Class-LocationEditManager]]. The callback is invoked in the UI thread.
 
 Referenced from: [[LocationEditManager|Class-LocationEditManager]].
 
