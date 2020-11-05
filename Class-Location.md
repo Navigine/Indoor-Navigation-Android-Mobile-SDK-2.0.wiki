@@ -55,7 +55,7 @@ public Sublocation getSublocationById(int id)
 Function is used for obtaining a sublocation with the specified identifier from the current location.
 
 ##### Parameters
- * `id` — the category identifier.
+ * `id` — the sublocation identifier.
 
 ##### Return value
 The [[Sublocation|Class-Sublocation]] of the current location with the specified
@@ -75,4 +75,3 @@ Function is used for obtaining a category with the specified identifier from the
 The [[Category |Class-Category]] of the current location with the specified
 identifier, if it exists. If category with the specified identifier doesn't
 exist, function returns `null`.
-
