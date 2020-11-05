@@ -1,4 +1,4 @@
-Class NotificationListener provides a callback to be invoked when [[NotificationManager|Class-NotificationManager]] detects beacon with notification. The callback is invoked in the UI thread.
+NotificationListener provides a callback to be invoked when [[NotificationManager|Class-NotificationManager]] detects beacon with notification. The callback is invoked in the UI thread.
 
 Referenced from: [[NotificationManager|Class-NotificationManager]].
 
