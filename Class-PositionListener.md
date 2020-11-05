@@ -1,4 +1,4 @@
-Class PositionListener provides a callback to be invoked when
+PositionListener provides a callback to be invoked when
 [[NavigationManager|Class-NavigationManager]] updates the position of the Android device. The callback is
 invoked in the UI thread.
 
