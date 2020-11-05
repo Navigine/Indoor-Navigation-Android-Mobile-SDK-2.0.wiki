@@ -1,4 +1,4 @@
-Class LocationListener provides a callback to be invoked when [[LocationManager class|Class-LocationManager]] downloads the location from server or load it from the storage. The callback is invoked in the UI thread.
+LocationListener provides a callback to be invoked when [[LocationManager class|Class-LocationManager]] downloads the location from server or load it from the storage. The callback is invoked in the UI thread.
 
 Referenced from: [[LocationManager|Class-LocationManager]].
 
