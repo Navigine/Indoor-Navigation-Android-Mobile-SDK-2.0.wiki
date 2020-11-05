@@ -10,18 +10,18 @@ Referenced from: [[RoutePath|Class-RoutePath]], [[Zone|Class-Zone]].
 public int getLocationId()
 ```
 
-Function returns the beacon's location identifier.
+Function returns the location identifier where point placed.
 
 ### Function getSublocationId
 ```java
 public int getSublocationId()
 ```
 
-Function returns the beacon's sublocation identifier.
+Function returns the sublocation identifier where point placed.
 
 ### Function getPoint
 ```java
 public Point getPoint()
 ```
 
-Function returns the beacon's X and Y coordinates in meters as Point (within the sublocation).
+Function returns the X and Y coordinates in meters as Point (within the sublocation).
