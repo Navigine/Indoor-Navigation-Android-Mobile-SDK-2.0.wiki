@@ -37,4 +37,4 @@ Function returns the position's accuracy.
 public float getAzimuth()
 ```
 
-Function returns the position's accuracy.
+Function returns the position's azimuth.
