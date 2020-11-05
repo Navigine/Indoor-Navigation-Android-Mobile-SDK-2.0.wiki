@@ -18,12 +18,12 @@ public int getSublocationId()
 
 Function returns the wifi's sublocation identifier.
 
-### Function getUuid
+### Function getMac
 ```java
-public String getUuid()
+public String getMac()
 ```
 
-Function returns the wifi's uuid (Mac address).
+Function returns the wifi's Mac address.
 
 ### Function getName
 ```java
