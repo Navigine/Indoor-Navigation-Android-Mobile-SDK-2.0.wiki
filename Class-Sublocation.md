@@ -100,7 +100,7 @@ geographic coordinates (latitude and longitude) using the geographic binding of
 the sublocation.
 
 ##### Parameters
- * `lp` — the sublocation local point.
+ * `lp` — the sublocation's local point.
 
 ##### Return value
 
@@ -115,7 +115,7 @@ Function is used for converting the global geographic coordinates (latitude and 
 to the local sublocation coordinates (x and y) using the geographic binding of the sublocation.
 
 ##### Parameters
- * `gp` — the global point.
+ * `gp` — the sublocation's global point.
 
 ##### Return value
 
