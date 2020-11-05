@@ -1,4 +1,4 @@
-Class RouteListener provides a callback to be invoked when [[RouteManager |Class-RouteManager]] updates the routes to the target point or from point to point. The callback is invoked in the UI thread.
+RouteListener provides a callback to be invoked when [[RouteManager |Class-RouteManager]] updates the routes to the target point or from point to point. The callback is invoked in the UI thread.
 
 Referenced from: [[RouteManager|Class-RouteManager]].
 
