@@ -6,7 +6,7 @@ Referenced from: [[LocationManager|Class-LocationManager]].
 public class LocationListener
 {
   public void onLocationLoaded(Location location);
-  public void onUploadProgress(int received, int total);
+  public void onDownloadProgress(int received, int total);
   public void onLocationFailed(Error error);
 }
 ```
