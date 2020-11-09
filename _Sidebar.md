@@ -42,7 +42,6 @@
  * [[ResourceUploadListener|Class-ResourceUploadListener]]
  * [[Notification|Class-Notification]]
  * [[Position|Class-Position]]
- * [[Polygon|Class-Polygon]]
  * [[SignalMeasurement|Class-SignalMeasurement]]
  * [[SensorMeasurement|Class-SensorMeasurement]]
  * [[Image|Class-Image]]
