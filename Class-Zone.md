@@ -51,4 +51,4 @@ Function returns the zone's alias name (external identifier).
 public Polygon getPolygon()
 ```
 
-Function returns the list of points composing the polygonal zone (see [[Polygon|Class-Polygon]] class).
+Function returns the list of points composing the polygonal zone.
