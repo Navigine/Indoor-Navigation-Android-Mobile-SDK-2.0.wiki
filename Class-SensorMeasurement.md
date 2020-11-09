@@ -12,7 +12,7 @@ public SignalType getType()
 Function returns the type of sensor.
 
 ##### Return value
-Type of the signal, which equal to one of the next enum elements: 
+Type of the sensor, which equal to one of the next enum elements: 
 - **ACCELEROMETER**
 - **MAGNETOMETER**
 - **GYROSCOPE**
