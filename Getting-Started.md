@@ -37,7 +37,7 @@ mLocationManager.addLocationListener(new LocationListener() {
   }
 
   @Override
-  public void onUploadProgress(int progress, int total) {
+  public void onDownloadProgress(int progress, int total) {
      // do smth with location download progress
   }
 
