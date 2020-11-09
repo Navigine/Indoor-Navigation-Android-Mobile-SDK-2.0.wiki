@@ -25,7 +25,7 @@ Type of the signal, which equals to one of the next enum elements:
 public String getId()
 ```
 
-Function returns the id of the signal.
+Function returns the id of the signal, like mac address for wifi, (uuid, major, minor) for beacon, etc.
 
 ### Function getRssi
 ```java
