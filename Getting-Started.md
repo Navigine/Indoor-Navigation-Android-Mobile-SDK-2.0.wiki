@@ -6,7 +6,7 @@ Register on http://client.navigine.com, create a location and get your personal 
 ##### Step 2
 Download "[[libnavigine.aar|https://github.com/Navigine/Android-SDK-2.0/blob/master/libs/libnavigine.aar]]" and add it to the Android project. For Android Studio users [this page](https://developer.android.com/studio/projects/android-library#AddDependency) may be useful.
 
-##### Step 4
+##### Step 3
 Initialize Navigation library in your code **before** any other library functions are called:
 ```java
 // Initialize Navigine library
@@ -24,7 +24,7 @@ If `mNavigineSdk` is null than library is not initialized and cannot be used. Th
  * Android device doesn't support Bluetooth 4.0;
  * CPU architecture is not supported yet.
 
-##### Step 5
+##### Step 4
 
 Get instance of [[LocationManager|class-LocationManager]], set [[LocationListener|class-LocationListener]]and download a location archive from the server using the following (or similar) code:
 
@@ -50,7 +50,7 @@ mLocationManager.addLocationListener(new LocationListener() {
 mLocationManager.setLocation(/* your location id */);
 ```
 
-##### Step 6
+##### Step 5
 If location archive was successfully loaded you can start navigation (see [[NavigationManager|Class-NavigationManager]] for details). You can set the [[LocationView|Class-LocationView]] and it will display your position, or you can use [[NavigationManager|Class-NavigationManager]] and get updates about your position through [[PositionListener|Class-PositionListener]].
 ```java
 NavigationManager mNavigationManager = mNavigineSdk.getNavigationManager();
