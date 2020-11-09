@@ -12,7 +12,7 @@ public SignalType getType()
 Function returns the type of signal.
 
 ##### Return value
-Type of the signal, which equal to one of the next enum elements: 
+Type of the signal, which equals to one of the next enum elements: 
 - **WIFI**
 - **BEACON**
 - **BLUETOOTH**
