@@ -72,6 +72,8 @@ name, uuid, guid, alias, point, etc.
 
 **[[Class LocationView|Class-LocationView]]** is used for displaying the location and elements on it, for making routes, adding map elements and working with gestures.
 
+**[[Class MapObjectData|Class-MapObjectData]]** is used for storing map object's data.
+
 **[[Class CircleMapObject|Class-CircleMapObject]]** is used for displaying the circle objects on map with different styles.
 
 **[[Class LineMapObject|Class-LineMapObject]]** is used for displaying the poly-line objects on map with different styles.
