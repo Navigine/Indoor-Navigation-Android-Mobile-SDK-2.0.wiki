@@ -67,3 +67,12 @@ public class MyApp extends Application {
 
 ...
 ```
+
+## Notifications in background
+
+* Request `ACCESS_BACKGROUND_LOCATION` and `FOREGROUND_SERVICE` permissions
+* Add foreground service to your app
+* Call `Navigine.setMode(Navigine.Mode.BACKGROUND);` when your app goes to background
+* Call `Navigine.setMode(Navigine.Mode.NORMAL);` when your app goes to foreground
+
+P.S Check NavigineDemo how to do it correct
