@@ -15,7 +15,6 @@ Function returns the notification's identifier.
 ```java
 public String getTitle()
 ```
-
 Function returns the notification's title.
 
 ### Function getContent
@@ -31,3 +30,40 @@ public String getImageId()
 ```
 
 Function returns the notification's image id, which could be used for getting [[Image|Class-Image]] using [[ResourceManager|Class-ResourceManager]].
+
+
+## Usage example
+
+
+```java
+
+public class MyApp extends Application {
+    public static LocationManager mLocationManager = null;
+    public static NotificationManager mNotificationManager = null;
+
+...
+
+    @Override
+    public void onCreate() {
+        super.onCreate();
+        NavigineSdk.setUserHash("0000-0000-0000-0000");
+        NavigineSdk.setServer("https://api.navigine.com");
+        mNavigineSdk = NavigineSdk.getInstance();
+        mLocationManager = mNavigineSdk.getLocationManager();
+        mLocationManager.setLocationId(12345);
+        mNotificationManager = mNavigineSdk.getNotificationManager(mLocationManager);
+
+        mNotificationManager.addNotificationListener(new NotificationListener() {
+            @Override
+            public void onNotificationLoaded(Notification notification) {
+                Log.d("Notification", "onNotificationReceived: " + notification.getTitle());
+            }
+
+            @Override
+            public void onNotificationFailed(Error error) {
+                Log.d("Notification", "onNotificationFailed: " + error.getMessage());
+            }
+        });
+
+...
+```
