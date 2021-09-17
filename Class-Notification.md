@@ -75,4 +75,4 @@ public class MyApp extends Application {
 * Call `Navigine.setMode(Navigine.Mode.BACKGROUND);` when your app goes to background
 * Call `Navigine.setMode(Navigine.Mode.NORMAL);` when your app goes to foreground
 
-P.S Check NavigineDemo how to do it correct
+P.S Check [NavigineDemo](https://github.com/Navigine/Indoor-Navigation-Android-Mobile-SDK-2.0/tree/master/NavigineDemo) how to do it correct
