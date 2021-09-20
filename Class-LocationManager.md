@@ -24,7 +24,7 @@ Function is used for removing previously added [[LocationListener|Class-Location
 ##### Parameters
  * `locationListener ` — [[LocationListener|Class-LocationListener]] class element.
 
-### Function setLocation
+### Function setLocationId
 ```java
 public void setLocationId(int locationId)
 ```
