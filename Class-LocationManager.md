@@ -26,7 +26,7 @@ Function is used for removing previously added [[LocationListener|Class-Location
 
 ### Function setLocation
 ```java
-public void setLocation(int locationId)
+public void setLocationId(int locationId)
 ```
 
 Function is used for setting current location, which will be downloaded from server or from storage, if it was downloaded before.
