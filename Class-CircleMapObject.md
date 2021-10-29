@@ -15,8 +15,7 @@ Function sets the position of circle object on the map.
  * `point` — location point in metric coordinates.
 
 ##### Return value
-`true` if success `false` if smth was wrong
-==
+* `true` if success `false` if smth was wrong
 
 ```java
 public void setPositionAnimated(LocationPoint point, float duration, AnimationType type)
@@ -29,6 +28,8 @@ Function sets the position of circle object on the map with animation
  * `duration` — animation duration in sec
  * `type` — [[AnimationType|AnimationType]] type of animation
 
+##### Return value
+* `true` if success `false` if smth was wrong
 
 
 
