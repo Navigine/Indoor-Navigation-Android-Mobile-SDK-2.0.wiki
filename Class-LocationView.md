@@ -10,7 +10,7 @@ public LocationView(final Context context, final AttributeSet attrs)
 
 Functions for initialization LocationView
 
-# Function getLocationViewController
+### Function getLocationViewController
 ```java
 public LocationViewController getLocationViewController()
 ```
