@@ -78,9 +78,6 @@ Function is used for removing icon map object from location view
 * `true` - if deletion was successful
 * `false` - if smth was wrong
 
-===
-
-
 ### Functions addPolylinenMapObject / removePolylineMapObject
 ```java
 public PolylineMapObject addPolylineMapObject()
@@ -103,3 +100,28 @@ Function is used for removing polylibe map object from location view
 ##### Return value
 * `true` - if deletion was successful
 * `false` - if smth was wrong
+
+
+===
+
+### Functions getZoomFactor / setMaxZoomFactor
+
+ZoomFactor — pixels per meter parameter how to scale location view
+
+```java
+public float getZoomFactor()
+```
+
+Function is used for getting current zoom factor of location view
+
+##### Return value
+`float` - current zoom factor
+
+```java
+public void setZoomFactor(float zoomFactor)
+```
+
+Set zoom factor of the location view
+
+##### Parameters
+ * `zoomFactor` — pixels per meter value
