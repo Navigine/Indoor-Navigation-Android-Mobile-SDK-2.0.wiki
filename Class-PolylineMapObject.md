@@ -1,4 +1,4 @@
-LineMapObject class is used for showing line objects on the map.
+PolylineMapObject class is used for showing polyline objects on the map.
 
 Referenced from: [[LocationView|Class-LocationView]].
 
