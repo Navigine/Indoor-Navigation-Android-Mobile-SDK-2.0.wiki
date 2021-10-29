@@ -54,3 +54,52 @@ Function is used for removing circle map object from location view
 ##### Return value
 * `true` - if deletion was successful
 * `false` - if smth was wrong
+
+### Functions addIconMapObject / removeIconMapObject
+```java
+public IconMapObject addIconMapObject()
+```
+
+Function is used for creating icon map object on location view and getting it.
+
+##### Return value
+[[IconMapObject class|class-IconMapObject]] element.
+
+```java
+public boolean removeIconMapObject(IconMapObject iconMapObject)
+```
+
+Function is used for removing icon map object from location view
+
+##### Parameters
+ * `iconMapObject` — [[IconMapObject class|class-IconMapObject]] element.
+
+##### Return value
+* `true` - if deletion was successful
+* `false` - if smth was wrong
+
+===
+
+
+### Functions addPolylinenMapObject / removePolylineMapObject
+```java
+public PolylineMapObject addPolylineMapObject()
+```
+
+Function is used for creating polyline map object on location view and getting it.
+
+##### Return value
+[[PolylineMapObject class|class-PolylineMapObject]] element.
+
+```java
+public boolean removePolylineMapObject(PolylineMapObject polylineMapObject)
+```
+
+Function is used for removing polylibe map object from location view
+
+##### Parameters
+ * `polylineMapObject` — [[PolylineMapObject class|class-PolylineMapObject]] element.
+
+##### Return value
+* `true` - if deletion was successful
+* `false` - if smth was wrong
