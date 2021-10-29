@@ -1,98 +1,60 @@
-TextureMapObject class is used for showing icon objects on the map.
+IconMapObject class is used for showing icon objects on the map.
 
 Referenced from: [[LocationView|Class-LocationView]].
 
 ## Public methods
 
-### Function setPosition
+### Functions setPosition / setPositionAnimated
 ```java
-public void setPosition(Point point)
+public boolean setPosition(LocationPoint point)
 ```
 
-Function sets the position of texture object on the map.
+Function sets the position of icon object on the map.
 
 ##### Parameters
- * `point` — x and y metric coordinates.
-
-### Function getPosition
-```java
-public Point getPosition()
-```
-
-Function returns the position of texture object on the map.
+ * `point` — location point in metric coordinates.
 
 ##### Return value
-X and y metric coordinates of texture object.
+* `true` if success `false` if smth was wrong
+
+```java
+public boolean setPositionAnimated(LocationPoint point, float duration, AnimationType type)
+```
+
+Function sets the position of icon object on the map with animation
+
+##### Parameters
+ * `point` — location point in metric coordinates.
+ * `duration` — animation duration in sec
+ * `type` — [[AnimationType|AnimationType]] type of animation
+
+##### Return value
+* `true` if success `false` if smth was wrong
+
 
 ### Function setSize
 ```java
-public void setSize(float width, float height)
+public boolean setSize(float width, float height);
 ```
 
-Function sets the size of texture object on the map.
+Function sets the size of icon object in pixels.
 
 ##### Parameters
- * `width` — width of texture object in metric coordinates. (You should know the size of base location view image, for fitting the screen)
- * `height` — height of texture object in metric coordinates. (You should know the size of base location view image, for fitting the screen)
+ * `width` — width of the icon object in pixels
+ * `height` — height of the icon object in pixels
 
-### Function getWidth
+### Function setVisible
 ```java
-public float getWidth()
+public void setVisible(boolean visible)
+```
+Function is used for setting the visibility of circle object on the map.
+
+### Function setBitmap
+```java
+public void setBitmap(android.graphics.Bitmap bitmap)
 ```
 
-Function returns the width of texture map object.
-
-##### Return value
-Width of texture in metric coordinates.
-
-### Function getHeight
-```java
-public float getHeight()
-```
-
-Function returns the height of texture map object.
-
-##### Return value
-Height of texture in metric coordinates.
-
-### Function setData
-```java
-public void setData(byte[] data)
-```
-
-Function sets the data for circle map object which could be used for distinguishing different objects on map.
+Function is used for setting bitmap of map object.
 
 ##### Parameters
- * `data` — byte array of data.
-
-### Function getData
-```java
-public byte[] getData()
-```
-
-Function returns the data attached to the circle object.
-
-##### Return value
-Byte array of data.
-
-### Function setEnabled
-```java
-public void setEnabled(boolean visibility)
-```
-
-Function is used for setting the visibility of texture object on the map.
-
-##### Parameters
- * `visibility` — visibility of texture map object on screen.
-
-### Function setTexture
-```java
-public void setTexture(byte[] data, int imageWidth, int imageHeight)
-```
-
-Function is used for setting the texture data and its width and height into texture map object.
-
-##### Parameters
- * `data` — byte array of image data.
- * `imageWidth` — width of image which should be shown in texture map object.
- * `imageHeight` — height of image which should be shown in texture map object.
+ * `bitmap` — android.graphics.Bitmap raster object 
