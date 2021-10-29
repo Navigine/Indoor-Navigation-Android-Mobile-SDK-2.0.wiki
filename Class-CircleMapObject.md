@@ -4,15 +4,33 @@ Referenced from: [[LocationView|Class-LocationView]].
 
 ## Public methods
 
-### Function setPosition
+### Functions setPosition / setPositionAnimated
 ```java
-public void setPosition(Point point)
+public boolean setPosition(LocationPoint point)
 ```
 
 Function sets the position of circle object on the map.
 
 ##### Parameters
- * `point` — x and y metric coordinates.
+ * `point` — location point in metric coordinates.
+
+##### Return value
+`true` if success `false` if smth was wrong
+==
+
+```java
+public void setPositionAnimated(LocationPoint point, float duration, AnimationType type)
+```
+
+Function sets the position of circle object on the map with animation
+
+##### Parameters
+ * `point` — location point in metric coordinates.
+ * `duration` — animation duration in sec
+ * `type` — [[AnimationType|AnimationType]] type of animation
+
+
+
 
 ### Function getPosition
 ```java
