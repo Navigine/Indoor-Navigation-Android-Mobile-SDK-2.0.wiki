@@ -150,6 +150,7 @@ Do not forget to set your User Hash and server before getting the instance of Na
 ```java
 ...
 
+  Navigine.initialize(context);
   NavigineSdk.setUserHash( /* Your User Hash*/ );
   NavigineSdk.setServer( /* Server Url */ );
   NavigineSdk mNavigineSdk = NavigineSdk.getInstance();
