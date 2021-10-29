@@ -76,9 +76,9 @@ name, uuid, guid, alias, point, etc.
 
 **[[Class CircleMapObject|Class-CircleMapObject]]** is used for displaying the circle objects on map with different styles.
 
-**[[Class LineMapObject|Class-LineMapObject]]** is used for displaying the poly-line objects on map with different styles.
+**[[Class PolyLineMapObject|Class-PolyLineMapObject]]** is used for displaying the poly-line objects on map with different styles.
 
-**[[Class TextureMapObject|Class-TextureMapObject]]** is used for displaying the image objects on map with different styles.
+**[[Class IconMapObject|Class-IconMapObject]]** is used for displaying the image objects on map with different styles.
 
 **[[Class TouchInput|Class-TouchInput]]** is used for interacting with gestures and touches.
 
