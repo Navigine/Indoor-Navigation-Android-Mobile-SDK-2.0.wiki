@@ -15,4 +15,6 @@ Functions for initialization LocationView
 public LocationViewController getLocationViewController()
 ```
 
-Function returns view controller for communication with LocationView 
+Function returns view controller for communication with LocationView
+
+Links [[LocationViewController|class-LocationViewController]]
