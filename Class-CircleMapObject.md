@@ -32,17 +32,6 @@ Function sets the position of circle object on the map with animation
 * `true` if success `false` if smth was wrong
 
 
-
-### Function getPosition
-```java
-public Point getPosition()
-```
-
-Function returns the position of circle object on the map.
-
-##### Return value
-X and y metric coordinates of circle object.
-
 ### Function setRadius
 ```java
 public void setRadius(float radius)
@@ -51,43 +40,12 @@ public void setRadius(float radius)
 Function sets the radius of circle object.
 
 ##### Parameters
- * `radius` — radius of the circle object on map, should be evaluated considering the fact that location view's width is from -1 to 1.
+ * `radius` — radius of the circle object in meters
 
-### Function getRadius
+### Function setVisible
 ```java
-public float getRadius()
+public void setVisible(boolean visible)
 ```
-
-Function returns the radius of circle object.
-
-##### Return value
-Radius of the circle map object.
-
-### Function setData
-```java
-public void setData(byte[] data)
-```
-
-Function sets the data for circle map object which could be used for distinguishing different objects on map.
-
-##### Parameters
- * `data` — byte array of data.
-
-### Function getData
-```java
-public byte[] getData()
-```
-
-Function returns the data attached to the circle object.
-
-##### Return value
-Byte array of data.
-
-### Function setEnabled
-```java
-public void setEnabled(boolean visibility)
-```
-
 Function is used for setting the visibility of circle object on the map.
 
 ### Function setColor
