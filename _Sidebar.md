@@ -23,7 +23,7 @@
  * [[LocationView|Class-LocationView]]
  * [[LocationViewController|Class-LocationViewController]]
  * [[CircleMapObject|Class-CircleMapObject]]
- * [[LineMapObject|Class-LineMapObject]]
+ * [[PolylineMapObject|Class-PolylineMapObject]]
  * [[IconMapObject|Class-IconMapObject]]
  * [[TouchInput|Class-TouchInput]]
  * [[ScaleResponder|Interface-ScaleResponder]]
