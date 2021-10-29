@@ -32,12 +32,25 @@ Function is used for setting the background color of screen.
 ##### Return value
 [[TouchInput class|class-TouchInput]] element.
 
-### Function addCircleMapObject
+### Functions addCircleMapObject / removeCircleMapObject
 ```java
 public CircleMapObject addCircleMapObject()
 ```
 
-Function is used for creating circle map object and getting it.
+Function is used for creating circle map object on location view and getting it.
 
 ##### Return value
 [[CircleMapObject class|class-CircleMapObject]] element.
+
+```java
+public boolean removeCircleMapObject(CircleMapObject circleMapObject)
+```
+
+Function is used for removing circle map object from location view
+
+##### Parameters
+ * `circleMapObject` — [[CircleMapObject class|class-CircleMapObject]] element.
+
+##### Return value
+* `true` - if deletion was successful
+* `false` - if smth was wrong
