@@ -1,4 +1,4 @@
-TextureMapObject class is used for showing texture objects on the map.
+TextureMapObject class is used for showing icon objects on the map.
 
 Referenced from: [[LocationView|Class-LocationView]].
 
