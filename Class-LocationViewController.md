@@ -31,3 +31,13 @@ Function is used for setting the background color of screen.
  * `alpha` — alpha color in range 0..1.
 ##### Return value
 [[TouchInput class|class-TouchInput]] element.
+
+### Function addCircleMapObject
+```java
+public CircleMapObject addCircleMapObject()
+```
+
+Function is used for creating circle map object and getting it.
+
+##### Return value
+[[CircleMapObject class|class-CircleMapObject]] element.
