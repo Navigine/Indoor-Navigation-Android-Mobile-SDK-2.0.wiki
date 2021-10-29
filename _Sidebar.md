@@ -24,7 +24,7 @@
  * [[LocationViewController|Class-LocationViewController]]
  * [[CircleMapObject|Class-CircleMapObject]]
  * [[LineMapObject|Class-LineMapObject]]
- * [[TextureMapObject|Class-TextureMapObject]]
+ * [[IconMapObject|Class-IconMapObject]]
  * [[TouchInput|Class-TouchInput]]
  * [[ScaleResponder|Interface-ScaleResponder]]
  * [[PanResponder|Interface-PanResponder]]
