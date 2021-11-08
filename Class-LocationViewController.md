@@ -102,7 +102,7 @@ Function is used for removing polylibe map object from location view
 * `false` - if smth was wrong
 
 
-### Functions getZoomFactor / setMaxZoomFactor
+### Functions getZoomFactor / setZoomFactor
 
 ZoomFactor — pixels per meter parameter how to scale location view
 
