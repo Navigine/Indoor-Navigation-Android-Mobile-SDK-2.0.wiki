@@ -4,7 +4,7 @@ steps:
 
 **Step 1.** Open/create your Android Studio project. Select "Project" view mode.
 
-[[pic05.png]]
+<img src="https://github.com/Navigine/Indoor-Navigation-Android-Mobile-SDK-2.0/wiki/pic05.png" width=240/>
 [[pic06.png]]
 
 **Step 2.** Go to "YourApp > app > build" element, right click on it and select

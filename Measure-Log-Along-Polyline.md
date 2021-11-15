@@ -14,7 +14,7 @@ For start using Navigine app you should:
 
 1. Go to **”Add beacons”** and click on “measure log along polyline” button in the top left corner.
 
-<img src="https://github.com/Navigine/Android-SDK/wiki/polyline_log_1.png" width=240/>
+<img src="https://github.com/Navigine/Indoor-Navigation-Android-Mobile-SDK-2.0/wiki/polyline_log_1.png" width=240/>
 
 2. After that you will see a menu  that you will use to specify a polyline (a route that you will take while recording log).
 
@@ -22,14 +22,14 @@ For start using Navigine app you should:
 
 4. Now you have to go to start point. At that point you click **“Start Measuring”** and start walking along route and at the same time. Our processing algorithms assume constant velocity motion, so please don’t make stops during log recording and try to keep approximately same speed during walking.
 
-<img src="https://github.com/Navigine/Android-SDK/wiki/polyline_log_2.png" width=240/>
+<img src="https://github.com/Navigine/Indoor-Navigation-Android-Mobile-SDK-2.0/wiki/polyline_log_2.png" width=240/>
 
 5. Each time you pass another checkpoint (vertex), you click **“Checkpoint”** in the application, so that application can bind your current position to current time label. All passed points and sections will be marked with green color.
 
-<img src="https://github.com/Navigine/Android-SDK/wiki/polyline_log_3.png" width=240/>
+<img src="https://github.com/Navigine/Indoor-Navigation-Android-Mobile-SDK-2.0/wiki/polyline_log_3.png" width=240/>
 
 6. After last checkpoint you will be shown the name of resulting log file and you can click **“Finish”**.
 
-<img src="https://github.com/Navigine/Android-SDK/wiki/polyline_log_4.png" width=240/>
+<img src="https://github.com/Navigine/Indoor-Navigation-Android-Mobile-SDK-2.0/wiki/polyline_log_4.png" width=240/>
 
 7. To share the log-file go to Profile tab -> “Wheel” (top right corner) -> Log management -> Tap on file.
