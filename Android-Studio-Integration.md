@@ -21,7 +21,7 @@ any file manager. Now file "NavigineSDK.jar" should appear in Android project.
 **Step 4.** Right-click on that file and select option "Add as library".
 
 <img src="https://github.com/Navigine/Indoor-Navigation-Android-Mobile-SDK-2.0/wiki/pic11.png" width=1024/>
-<img src="https://github.com/Navigine/Indoor-Navigation-Android-Mobile-SDK-2.0/wiki/pic12.png" width=480/>
+<img src="https://github.com/Navigine/Indoor-Navigation-Android-Mobile-SDK-2.0/wiki/pic12.png" width=240/>
 
 
 After that, functions from Navigation library must become accessible:
