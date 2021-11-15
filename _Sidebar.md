@@ -2,8 +2,6 @@
  * [[Navigine App Tutorial|Navigine-App-Tutorial]]
  * [[Android Studio Integration|Android-Studio-Integration]]
  * [[Getting Started|Getting-Started]]
- * [[Push Notifications|Push-notifications]]
- * [[Custom Bluetooth and WiFi signals providing|Custom Bluetooth and WiFi signals providing]]
  * [[Measure Log Along Polyline|Measure Log Along Polyline]]
 
 **Classes**
