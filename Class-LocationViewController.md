@@ -139,7 +139,7 @@ public void pickMapObjectAt(float posX, float posY)
 ```
 
 Function is used for picking map object on location view.
-Results will be returned in a callback to the object set by [[setPickListener|https://github.com/Navigine/Indoor-Navigation-Android-Mobile-SDK-2.0/wiki/Class-LocationViewController#functions-addcirclemapobject--removecirclemapobject]]
+Results will be returned in a callback to the object set by [[setPickListener|https://github.com/Navigine/Indoor-Navigation-Android-Mobile-SDK-2.0/wiki/Class-LocationViewController#function-setpicklistener]]
 
 
 ##### Parameters
