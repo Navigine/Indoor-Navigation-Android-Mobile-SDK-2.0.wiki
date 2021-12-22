@@ -123,3 +123,18 @@ Set zoom factor of the location view
 
 ##### Parameters
  * `zoomFactor` — pixels per meter value
+
+
+### Function pickMapObjectAt
+
+```java
+public void pickMapObjectAt(float posX, float posY) 
+```
+
+Function is used for picking map object on location view.
+Results will be returned in a callback to the object set by [setPickListener]
+
+
+##### Parameters
+ * `posX` — horizontal screen coordinate
+ * `posY` — vertical screen coordinate
