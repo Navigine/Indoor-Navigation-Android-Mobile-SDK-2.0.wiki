@@ -132,7 +132,7 @@ public void pickMapObjectAt(float posX, float posY)
 ```
 
 Function is used for picking map object on location view.
-Results will be returned in a callback to the object set by [setPickListener]
+Results will be returned in a callback to the object set by [[setPickListener|setPickListener]]
 
 
 ##### Parameters
