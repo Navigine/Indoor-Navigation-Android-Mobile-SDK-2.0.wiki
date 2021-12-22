@@ -124,6 +124,13 @@ Set zoom factor of the location view
 ##### Parameters
  * `zoomFactor` — pixels per meter value
 
+### Function setPickListener
+
+```java
+public void setPickListener(final PickListener listener)
+```
+
+Set a [[listener|class-PickListener]] for MapObject pick events.
 
 ### Function pickMapObjectAt
 
@@ -132,7 +139,7 @@ public void pickMapObjectAt(float posX, float posY)
 ```
 
 Function is used for picking map object on location view.
-Results will be returned in a callback to the object set by [[PickListener|setPickListener]]
+Results will be returned in a callback to the object set by [[setPickListener|https://github.com/Navigine/Indoor-Navigation-Android-Mobile-SDK-2.0/wiki/Class-LocationViewController#functions-addcirclemapobject--removecirclemapobject]]
 
 
 ##### Parameters
