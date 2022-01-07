@@ -26,7 +26,7 @@ If `mNavigineSdk` is null than library is not initialized and cannot be used. Th
 
 ##### Step 4
 
-Get instance of [[LocationManager|class-LocationManager]], set [[LocationListener|class-LocationListener]]and download a location archive from the server using the following (or similar) code:
+Get instance of [[LocationManager|class-LocationManager]], set [[LocationListener|class-LocationListener]] and download a location archive from the server using the following (or similar) code:
 
 ```java
 LocationManager mLocationManager = mNavigineSdk.getLocationManager();
