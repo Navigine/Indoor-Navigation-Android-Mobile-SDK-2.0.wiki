@@ -74,3 +74,11 @@ Add following code in layout xml file
         android:layout_width="match_parent"
         android:layout_height="match_parent">
 ```
+
+#### Step 7 
+
+Use LocationView in your code
+
+``` java
+
+````
