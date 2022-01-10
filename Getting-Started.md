@@ -81,4 +81,18 @@ Use LocationView in your code
 
 ``` java
 
+public class NavigationFragment extends Fragment {
+    LocationView mLocationView;
+    IconMapObject mPosition = null;
+
+
+    @Override
+    public View onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {
+        mLocationView = view.findViewById(R.id.location_view);
+        mPosition = locationView.getLocationViewController().addIconMapObject();
+        mPosition.setSize(30, 30);
+        mPosition.setBitmap(BitmapFactory.decodeResource(getResources(), R.drawable.blue_dot));
+    }
+}
+
 ````
