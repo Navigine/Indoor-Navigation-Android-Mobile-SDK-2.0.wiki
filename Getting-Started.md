@@ -69,28 +69,8 @@ mNavigationManager.addPositionListener(new PositionListener() {
 ##### Step 6
 Add following code in layout xml file
 ```xml
-
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.coordinatorlayout.widget.CoordinatorLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent">
-
-    <androidx.constraintlayout.widget.ConstraintLayout
+    <com.navigine.view.LocationView
+        android:id="@+id/location_view"
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        xmlns:app="http://schemas.android.com/apk/res-auto"
-        tools:context=".NavigationFragment">
-
-...
-
-        <com.navigine.view.LocationView
-            android:id="@+id/location_view"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent">
-...
-
-    </androidx.constraintlayout.widget.ConstraintLayout>
-</androidx.coordinatorlayout.widget.CoordinatorLayout>
+        android:layout_height="match_parent">
 ```
