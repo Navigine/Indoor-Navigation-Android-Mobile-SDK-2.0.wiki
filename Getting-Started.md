@@ -66,3 +66,13 @@ mNavigationManager.addPositionListener(new PositionListener() {
   }
 });
 ```
+##### Step 6
+Add following code in layout xml file
+```xml
+
+<com.navigine.view.LocationView
+    android:id="@+id/location_view"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+```
