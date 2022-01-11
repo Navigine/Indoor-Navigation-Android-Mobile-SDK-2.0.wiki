@@ -112,9 +112,6 @@ public class NavigationFragment extends Fragment {
           }
       });
     }
-
-mLocationView.getLocationViewController().setSublocationId(sublocation.getId());
-
 }
 
 ````
