@@ -83,6 +83,7 @@ Use LocationView in your code
 
 public class NavigationFragment extends Fragment {
     LocationView mLocationView;
+    LocationManager mLocationManager
     IconMapObject mPosition = null;
 
 
@@ -92,7 +93,28 @@ public class NavigationFragment extends Fragment {
         mPosition = locationView.getLocationViewController().addIconMapObject();
         mPosition.setSize(30, 30);
         mPosition.setBitmap(BitmapFactory.decodeResource(getResources(), R.drawable.blue_dot));
+
+        mLocationManager = mNavigineSdk.getLocationManager();
+        mLocationManager.addLocationListener(new LocationListener() {
+          @Override
+          public void onLocationLoaded(Location location) {
+             locationView.getLocationViewController().setSublocationId(location.getSublocations().get(0).getId());
+          }
+
+          @Override
+          public void onDownloadProgress(int progress, int total) {
+             // do smth with location download progress
+          }
+
+          @Override
+          public void onLocationFailed(Error error) {
+             // do smth if error occurs during downloading location
+          }
+      });
     }
+
+mLocationView.getLocationViewController().setSublocationId(sublocation.getId());
+
 }
 
 ````
