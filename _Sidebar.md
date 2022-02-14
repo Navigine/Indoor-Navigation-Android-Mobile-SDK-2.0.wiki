@@ -2,7 +2,6 @@
  * [[Navigine App Tutorial|Navigine-App-Tutorial]]
  * [[Android Studio Integration|Android-Studio-Integration]]
  * [[Getting Started|Getting-Started]]
- * [[Measure Log Along Polyline|Measure Log Along Polyline]]
 
 **Classes**
  * **[[NavigineSdk|Class-NavigineSdk]]**
