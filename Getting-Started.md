@@ -1,7 +1,7 @@
 To start using Navigation library in your project you should do the following steps.
 
 ##### Step 1
-Register on http://client.navigine.com, create a location and get your personal security key in the profile (it has the form 16 hexadecimal digits: `XXXX-XXXX-XXXX-XXXX`).
+Register on http://locations.navigine.com, create a location and get your personal security key in the profile (it has the form 16 hexadecimal digits: `XXXX-XXXX-XXXX-XXXX`).
 
 ##### Step 2
 Download "[[libnavigine.aar|https://github.com/Navigine/Android-SDK-2.0/blob/master/libs/libnavigine.aar]]" and add it to the Android project. For Android Studio users [this page](https://developer.android.com/studio/projects/android-library#AddDependency) may be useful.
