@@ -10,7 +10,7 @@ Download and install Navigine application in the [[Google Play Store|https://pla
 
 For start using Navigine app you should:
 
-1. Create an account on website https://client.navigine.com
+1. Create an account on website https://locations.navigine.com
 
 2. Create a location.
 
