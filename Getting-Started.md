@@ -15,7 +15,7 @@ Navigine.initialize(Context);
 // Set user hash and server before getting the instance of [[NavigineSdk|class-NavigineSdk]]
 
 NavigineSdk.setUserHash(mUserHash); // your user hash from the server
-NavigineSdk.setServer(mLocationServer); // your server url (by default `https://api.navigine.com`)
+NavigineSdk.setServer(mLocationServer); // your server url (by default `https://ips.navigine.com`)
 NavigineSdk mNavigineSdk = NavigineSdk.getInstance();
 ```
 
