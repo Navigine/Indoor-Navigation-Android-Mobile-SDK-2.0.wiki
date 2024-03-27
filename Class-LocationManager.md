@@ -6,7 +6,7 @@ Referenced from: [[NavigineSdk|Class-NavigineSdk]].
 
 ### Function addLocationListener
 ```java
-public void addLocationListener(LocationListener locationListener)
+public abstract void addLocationListener(LocationListener listener);
 ```
 
 Function is used for adding [[LocationListener|Class-LocationListener]] class element which will notify about newly downloaded and set location.
@@ -16,7 +16,7 @@ Function is used for adding [[LocationListener|Class-LocationListener]] class el
 
 ### Function removeLocationListener
 ```java
-public void removeLocationListener(LocationListener locationListListener)
+public abstract void removeLocationListener(LocationListener listener);
 ```
 
 Function is used for removing previously added [[LocationListener|Class-LocationListener]] class element.
@@ -26,7 +26,7 @@ Function is used for removing previously added [[LocationListener|Class-Location
 
 ### Function setLocationId
 ```java
-public void setLocationId(int locationId)
+public abstract void setLocationId(int locationId);
 ```
 
 Function is used for setting current location, which will be downloaded from server or from storage, if it was downloaded before.
@@ -36,10 +36,21 @@ Function is used for setting current location, which will be downloaded from ser
 
 ### Function getLocation
 ```java
-public int getLocationId()
+public abstract int getLocationId();
 ```
 
 Function is used for getting current location id.
 
 ##### Return value
 Id of current set location.
+
+
+### Function setLocationUpdateInterval
+```java
+public abstract void setLocationUpdateInterval(int interval);
+```
+
+Аunction is used to set the interval for checking the availability of a new version of the location.
+
+##### Parameters
+ * `interval ` — interval in seconds for checking the availability of a new version of the location.

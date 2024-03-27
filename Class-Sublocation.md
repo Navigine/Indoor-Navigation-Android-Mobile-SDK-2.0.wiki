@@ -8,91 +8,127 @@ Referenced from: [[Location|Class-Location]].
 
 ### Function getId
 ```java
-public int getId()
+public abstract int getId();
 ```
 
 Function returns the sublocation's identifier.
 
 ### Function getLocation
 ```java
-public int getLocation()
+public abstract int getLocation();
 ```
 
 Function returns the location's identifier.
 
 ### Function getName
 ```java
-public String getName()
+public abstract String getName();
 ```
 
 Function returns the sublocation's name.
 
 ### Function getWidth
 ```java
-public float getWidth()
+public abstract float getWidth();
 ```
 
 Function returns the sublocation's width (in meters).
 
 ### Function getHeight
 ```java
-public float getHeight()
+public abstract float getHeight();
 ```
 
 Function returns the sublocation's height (in meters).
 
+### Function getAltitude
+```java
+public abstract float getAltitude();
+```
+
+Function returns the sublocation's altitude (in meters).
+
 ### Function getAzimuth
 ```java
-public float getAzimuth()
+public abstract float getAzimuth();
 ```
 
 Function returns the sublocation's azimuth angle (in degrees, clockwise).
 
-### Function getImageId
+### Function getOriginPoint
 ```java
-public String getImageId()
+public abstract GlobalPoint getOriginPoint();
 ```
 
-Function returns the image id, which could be used for getting [[Image|Class-Image]] using [[ResourceManager|Class-ResourceManager]].
+Function returns the sublocation's origin point (in lat, lon).
+
+
+### Function getLevelId
+```java
+public abstract String getLevelId();
+```
+
+Function returns the sublocation's level id.
+
+
+### Function getExternalId
+```java
+public abstract String getExternalId();
+```
+
+Function returns the sublocation's external id.
 
 ### Function getBeacons
 ```java
-public ArrayList<Beacon> getBeacons()
+public abstract ArrayList<Beacon> getBeacons();
 ```
 
 Function returns the list of beacons, attached to this sublocation (see [[Beacon|Class-Beacon]] class).
 
 ### Function getEddystones
 ```java
-public ArrayList<Eddystone> getEddystones()
+public abstract ArrayList<Eddystone> getEddystones();
 ```
 
 Function returns the list of eddystones, attached to this sublocation (see [[Eddystone|Class-Eddystone]] class).
 
 ### Function getWifis
 ```java
-public ArrayList<Wifi> getWifis()
+public abstract ArrayList<Wifi> getWifis();
 ```
 
 Function returns the list of wifis, attached to this sublocation (see [[Wifi|Class-Wifi]] class).
 
 ### Function getVenues
 ```java
-public ArrayList<Venue> getVenues()
+public abstract ArrayList<Venue> getVenues();
 ```
 
 Function returns the list of venues, attached to this sublocation (see [[Venue|Class-Venue]] class).
 
 ### Function getZones
 ```java
-public ArrayList<Zone> getZones()
+public abstract ArrayList<Zone> getZones();
 ```
 
 Function returns the list of zones from this sublocation (see [[Zone|Class-Zone]] class).
 
+### Function getImage
+```java
+public abstract android.graphics.Bitmap getImage(Integer maxTextureSize);
+```
+Function returns the origin sublocation image with specified maxTextureSize.
+
+##### Parameters
+ * `maxTextureSize` — scale parameter. Could be zero
+
+##### Return value
+
+android.graphics.Bitmap image — sublocation image.
+
 ### Function localToGlobal
 ```java
-public GlobalPoint localToGlobal(LocationPoint lp)
+public abstract GlobalPoint localToGlobal(LocationPoint localPoint);
 ```
 
 Function is used for converting the local sublocation coordinates to the global
@@ -100,7 +136,7 @@ geographic coordinates (latitude and longitude) using the geographic binding of
 the sublocation.
 
 ##### Parameters
- * `lp` — the sublocation's local point.
+ * `localPoint` — the sublocation's local point.
 
 ##### Return value
 
@@ -108,14 +144,14 @@ Global point — the geographical latitude and longitude, corresponding to the s
 
 ### Function globalToLocal
 ```java
-public LocationPoint globalToLocal(GlobalPoint gp)
+public abstract LocationPoint globalToLocal(GlobalPoint globalPoint);
 ```
 
 Function is used for converting the global geographic coordinates (latitude and longitude)
 to the local sublocation coordinates (x and y) using the geographic binding of the sublocation.
 
 ##### Parameters
- * `gp` — the sublocation's global point.
+ * `globalPoint` — the sublocation's global point.
 
 ##### Return value
 
@@ -123,7 +159,7 @@ The location point within the sublocation corresponding to the specified global 
 
 ### Function getVenueById
 ```java
-public Venue getVenueById(int id)
+public abstract Venue getVenueById(int id);
 ```
 
 ##### Parameters
@@ -135,7 +171,7 @@ Function returns the venue (within the current sublocation) with the specified i
 
 ### Function getZoneById
 ```java
-public Zone getZoneById(int id)
+public abstract Zone getZoneById(int id);
 ```
 
 ##### Parameters
@@ -144,3 +180,16 @@ public Zone getZoneById(int id)
 ##### Return value
 
 Function returns the zone (within the current sublocation) with the specified identifier or `null` if no such zone exists.
+
+
+### Function getGraph
+```java
+public abstract Graph getGraph(String tag);
+```
+
+##### Parameters
+ * `tag ` — graph tag
+
+##### Return value
+
+Function returns graph (within the current sublocation) with the specified identifier or `null` if no such graph.

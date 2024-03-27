@@ -6,7 +6,7 @@ Referenced from: [[NavigineSdk|Class-NavigineSdk]].
 
 ### Function addLocationListListener
 ```java
-public void addLocationListListener(LocationListListener locationListListener)
+public abstract void addLocationListListener(LocationListListener listener);
 ```
 
 Function is used for adding [[LocationListListener|Class-LocationListListener]] class element which will notify about newly downloaded location info list.
@@ -17,10 +17,26 @@ Function is used for adding [[LocationListListener|Class-LocationListListener]] 
 
 ### Function removeLocationListListener
 ```java
-public void removeLocationListListener(LocationListListener locationListListener)
+public abstract void removeLocationListListener(LocationListListener listener);
 ```
 
 Function is used for removing previously added [[LocationListListener|Class-LocationListListener]] class element.
 
 ##### Parameters
  * `locationListListener ` — [[LocationListListener|Class-LocationListListener]] class element.
+
+
+### Function updateLocationList
+```java
+public abstract void updateLocationList();
+```
+
+The function is used to force update of the location info list
+
+
+### Function getLocationList
+```java
+public abstract HashMap<Integer, LocationInfo> getLocationList();
+```
+
+The function is used to get current list of available locations info

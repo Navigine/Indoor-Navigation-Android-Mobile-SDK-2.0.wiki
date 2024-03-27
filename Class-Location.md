@@ -8,45 +8,45 @@ Referenced from: [[LocationManager|Class-LocationManager]].
 
 ### Function getId
 ```java
-public int getId()
+public abstract int getId();
 ```
 
-Function returns the location's identifier.
+Function returns location's identifier.
 
 ### Function getVersion
 ```java
-public int getVersion()
+public abstract int getVersion();
 ```
 
-Function returns the location's version.
+Function returns location's version.
 
 ### Function getName
 ```java
-public String getName()
+public abstract String getName();
 ```
 
-Function returns the location's name.
+Function returns location's name.
 
 ### Function getDescript
 ```java
-public String getDescript()
+public abstract String getDescript();
 ```
 
-Function returns the location's description.
+Function returns location's description.
 
 ### Function getSublocations
 ```java
-public ArrayList<Sublocation> getSublocations()
+public abstract ArrayList<Sublocation> getSublocations();
 ```
 
-Function returns the list of sublocations (see [[Sublocation|Class-Sublocation]] class).
+Function returns list of sublocations (see [[Sublocation|Class-Sublocation]] class).
 
 ### Function getCategories
 ```java
-public ArrayList<Category> getCategories()
+public abstract ArrayList<Category> getCategories();
 ```
 
-Function returns the list of venue categories defined for the location (see [[Category|Class-Category]] class).
+Function returns list of venue categories defined for the location (see [[Category|Class-Category]] class).
 
 ### Function getSublocationById
 ```java

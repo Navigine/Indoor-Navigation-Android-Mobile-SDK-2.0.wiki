@@ -15,18 +15,18 @@ Navigation library.
 ## Navigine Sdk
 
 **[[Class NavigineSdk|Class-NavigineSdk]]** is the main class of Navigation
-library. It contains a list of static functions for initializing library, and 
+library. It contains a list of static functions for initializing library, and
 list of functions for getting access to the managers, each of which will provide
 different opportunities for working with SDK.
 
 ## Managers
 
-**[[Class LocationListManager|Class-LocationListManager]]** is used for working with the list of locations. 
+**[[Class LocationListManager|Class-LocationListManager]]** is used for working with the list of locations.
 It provides public function for adding and removing [[LocationListListener|Class-LocationListListener]] callback.
 
 **[[Class LocationManager|Class-LocationManager]]** is used for working with Location. It
-loads location, keeps it up to date with the server version, and provides public functions 
-for adding [[LocationListener|Class-LocationListener]] callback and for setting current location.
+loads location, keeps it up to date with the server version, and provides public functions
+for adding [[LocationListener|Class-LocationListener]] callback and for setting current location id.
 
 **[[Class NavigationManager|Class-NavigationManager]]** is used for working with position. It provides public functions for starting and stopping log recording, and for adding [[PositionListener|Class-PositionListener]] callback which will notify about new position.
 
@@ -34,7 +34,7 @@ for adding [[LocationListener|Class-LocationListener]] callback and for setting 
 
 **[[Class ZoneManager|Class-ZoneManager]]** is used for working with the zones. It provides public function for adding [[ZoneListener|Class-ZoneListener]] callback which will notify about entering or leaving zones.
 
-**[[Class NotificationManager|Class-NotificationManager]]** is used for working with the notifications. It provides public function for adding 
+**[[Class NotificationManager|Class-NotificationManager]]** is used for working with the notifications. It provides public function for adding
 [[NotificationListener|Class-NotificationListener]] callback which will notify after seeing the beacon with some notification.
 
 **[[Class MeasurementManager|Class-MeasurementManager]]** is used for working with the sensors and signals. It contains public functions for adding [[MeasurementListener|Class-MeasurementListener]] which will provide  the current signals and sensors data.
@@ -54,10 +54,10 @@ identifier, name, width, height, list of transmitters of all types, etc.
 **[[Class Category|Class-Category]]** contains category parameters: identifier,
 name and image id.
 
-**[[Class Venue|Class-Venue]]** contains venue parameters: identifier, 
+**[[Class Venue|Class-Venue]]** contains venue parameters: identifier,
 name, major, phone, description, point, etc.
 
-**[[Class Zone|Class-Zone]]** contains zone parameters: identifier, 
+**[[Class Zone|Class-Zone]]** contains zone parameters: identifier,
 name, uuid, guid, alias, point, etc.
 
 #### Transmitters
@@ -112,27 +112,27 @@ name, uuid, guid, alias, point, etc.
 
 **[[ResourceListener|Class-ResourceListener]]** is used for notifying when the image is loaded or failed.
 
-**[[ResourceUploadListener|Class-ResourceUploadListener]]** is used for notifying when the file is loaded to the server or failed. 
+**[[ResourceUploadListener|Class-ResourceUploadListener]]** is used for notifying when the file is loaded to the server or failed.
 
 ## Secondary classes
 
-**[[Class Notification|Class-Notification]]** contains notification parameters: identifier, 
+**[[Class Notification|Class-Notification]]** contains notification parameters: identifier,
 title, content and image id.
 
-**[[Class Position|Class-Position]]** contains position parameters: identifier, 
+**[[Class Position|Class-Position]]** contains position parameters: identifier,
 point, time, list of [[RoutePaths|Class-RoutePath]], etc.
 
-**[[Class SignalMeasurement|Class-SignalMeasurement]]** contains signal parameters: identifier, 
+**[[Class SignalMeasurement|Class-SignalMeasurement]]** contains signal parameters: identifier,
 type, rssi and distance.
 
 **[[Class SensorMeasurement|Class-SensorMeasurement]]** contains sensor parameters: type and its values.
 
 **[[Class Image|Class-Image]]** contains image parameters and could be used for getting Bitmap: data, width, height.
 
-**[[Class RoutePath|Class-RoutePath]]** contains route path parameters: length, 
+**[[Class RoutePath|Class-RoutePath]]** contains route path parameters: length,
 list of [[RouteEvents|Class-RouteEvent]], list of [[LocationPoints|Class-LocationPoint]].
 
-**[[Class RouteEvent|Class-RouteEvent]]** contains route event parameters: distance, 
+**[[Class RouteEvent|Class-RouteEvent]]** contains route event parameters: distance,
 value, route event type.
 
 **[[Class LocationPoint|Class-LocationPoint]]** contains location point parameters: location id, sublocation id, point.
