@@ -1,40 +1,46 @@
-Position class is used for storing the route path between the two points on the location.
+Position class describing user's position.
 
 Referenced from: [[PositionListener|Class-PositionListener]].
 
 ## Public methods
 
-### Function getLocationId
-```java
-public int getLocationId()
-```
-
-Function returns the position's location identifier.
-
-### Function getSublocationId
-```java
-public int getSublocationId()
-```
-
-Function returns the position's sublocation identifier.
-
 ### Function getPoint
 ```java
-public Point getPoint()
+public GlobalPoint getPoint()
 ```
 
-Function returns the X and Y coordinates in meters as Point (within the sublocation).
+Function returns position in WGS84 coordinates.
 
 ### Function getAccuracy
 ```java
-public float getAccuracy()
+public double getAccuracy()
 ```
 
-Function returns the position's accuracy.
+Function returns position accuracy in meters.
 
-### Function getAzimuth
+### Function getHeading
 ```java
-public float getAzimuth()
+public Double getHeading()
 ```
 
-Function returns the position's azimuth.
+Function returns angle of rotation about the -Z axis (in radians).
+This value represents the angle between the device's Y
+axis and the magnetic north pole. When facing north, this
+angle is 0, when facing south, this angle is pi.
+Likewise, when facing east, this angle is pi/2, and
+when facing west, this angle is -pi/2. The range of
+values is [-pi, pi].
+
+### Function getLocationPoint
+```java
+public LocationPoint getLocationPoint()
+```
+
+Function returns position in metrics coordinates at calculated location and sublocation.
+
+### Function getLocationHeading
+```java
+public Double getLocationHeading()
+```
+
+Function returns value similiar to `heading` but with respect to `sublocation north` (top of the image)
