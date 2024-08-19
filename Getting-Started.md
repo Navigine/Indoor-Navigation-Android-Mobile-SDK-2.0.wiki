@@ -14,9 +14,10 @@ Navigine.initialize(Context);
 
 // Set user hash and server before getting the instance of [[NavigineSdk|class-NavigineSdk]]
 
-NavigineSdk.setUserHash(mUserHash); // your user hash from the server
-NavigineSdk.setServer(mLocationServer); // your server url (by default `https://ips.navigine.com`)
 NavigineSdk mNavigineSdk = NavigineSdk.getInstance();
+mNavigineSdk.setUserHash(mUserHash); // your user hash from the server
+mNavigineSdk.setServer(mLocationServer); // your server url (by default `https://ips.navigine.com`)
+
 ```
 
 If `mNavigineSdk` is null than library is not initialized and cannot be used. This generally happens in one of the following cases:
